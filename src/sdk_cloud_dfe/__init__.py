@@ -10,6 +10,7 @@ from .Emitente import Emitente
 from .Gnre import Gnre
 from .Mdfe import Mdfe
 from .Nfce import Nfce
+from .Nfabi import Nfabi
 from .Nfcom import Nfcom
 from .Nfe import Nfe
 from .Nfse import Nfse
@@ -31,6 +32,7 @@ __all__ = ["Averbacao",
            "Gnre",
            "Mdfe",
            "Nfce",
+           "Nfabi",
            "Nfcom",
            "Nfe",
            "Nfse",
