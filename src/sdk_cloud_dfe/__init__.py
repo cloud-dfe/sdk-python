@@ -11,6 +11,7 @@ from .Gnre import Gnre
 from .Mdfe import Mdfe
 from .Nfce import Nfce
 from .Nfabi import Nfabi
+from .Nfag import Nfag
 from .Nfcom import Nfcom
 from .Nfe import Nfe
 from .Nfse import Nfse
@@ -33,6 +34,7 @@ __all__ = ["Averbacao",
            "Mdfe",
            "Nfce",
            "Nfabi",
+           "Nfag",
            "Nfcom",
            "Nfe",
            "Nfse",
