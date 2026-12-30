@@ -18,6 +18,9 @@ class Nfabi(Base):
     def cancela(self, payload: any) -> any:
         return self.client.send("POST", "/nfabi/cancela", payload)
     
+    def substitui(self, payload: any) -> any:
+        return self.client.send("POST", "/nfabi/substitui", payload)
+    
     def parcela(self, payload: any) -> any:
         return self.client.send("POST", "/nfabi/parcela", payload)
     

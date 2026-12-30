@@ -18,6 +18,9 @@ class Nfag(Base):
     def cancela(self, payload: any) -> any:
         return self.client.send("POST", "/nfag/cancela", payload)
     
+    def substitui(self, payload: any) -> any:
+        return self.client.send("POST", "/nfag/substitui", payload)
+    
     def busca(self, payload: any) -> any:
         return self.client.send("POST", "/nfag/busca", payload)
     

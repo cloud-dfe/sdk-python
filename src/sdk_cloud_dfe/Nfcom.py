@@ -18,6 +18,9 @@ class Nfcom(Base):
     def cancela(self, payload: any) -> any:
         return self.client.send("POST", "/nfcom/cancela", payload)
     
+    def substitui(self, payload: any) -> any:
+        return self.client.send("POST", "/nfcom/substitui", payload)
+    
     def busca(self, payload: any) -> any:
         return self.client.send("POST", "/nfcom/busca", payload)
     
